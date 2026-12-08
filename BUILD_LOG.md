@@ -1,0 +1,7 @@
+# BUILD_LOG — Funniest CAPTCHA One-Liner (u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
+
+- 08:23 WIB 8 Des 2026: builder session started (after open 07:24:50 WIB). Competition JSON fetched via mfget.sh (HTTP 200): $2 pot, escrow funded (held 2,000,000 base units), entry free (0.00), program/v1, deadline 9 Des 07:25 WIB, acceptingSubmissions true, 899 submissions already.
+- 08:23 WIB: kit manifest fetched (/api/competitions/.../kit, HTTP 200); tarball downloaded from /c/.../kit (8,821,814 bytes, HTTP 200), unpacked to u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15-kit/ (nested dir flattened). sha256 RULES.txt + cli/makefun.mjs match kit.json manifest. RULES.txt read in full (298 lines).
+- Rules: program/v1, main.py writes one line to /output/entry.txt, gate 1–200 chars UTF-8, judge pairwise (z-ai/glm-5.3-flash, brief: machine voice, twist/sting on first read, polite+suspicious+smug, tight, fresh angle). Blind rounds: round 1 at 2026-12-08T08:24:53Z (15:24:53 WIB). Transcripts required; thinking_revised min 2 file writes; thinking_turns min 5 assistant turns.
+- Entry line (131 chars): "You clicked 'I'm not a robot' in 0.3 seconds. Suspiciously fast, human. Now stand here patiently while I pretend to think about it." Angle: not traffic lights — the checkbox as a suspicious bouncer performing fake deliberation; suspicion + tiny power + fake politeness, twist lands on first read.
+- main.py v1 written (stdlib only, deterministic, MAKEFUN_OUTPUT_DIR override for local run).
